@@ -1,6 +1,6 @@
 # Library Management System (Python + MySQL)
 
-This is a simple **Library Management System** built using **Python and MySQL**.
+This is a simple Library Management System** built using **Python and MySQL.
 The main goal of this project is to manage books in a library and keep track of issued books.
 
 The system works through a **command-line menu**, where a user can add books, view books, issue books, return books, and manage library records easily.
